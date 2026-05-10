@@ -1,5 +1,7 @@
 # Claude Projects
 
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+
 Este repositório reúne projetos desenvolvidos com o auxílio do Claude Code.
 
 ## Estrutura
